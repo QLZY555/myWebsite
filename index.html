@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        /* 全局样式设定 */
+        :root {
+            --bg-color: #f4f5f7; /* 浅灰色背景 */
+            --card-bg: #ffffff;
+            --text-main: #1d1d1f;
+            --text-secondary: #515154;
+            --accent-color: #0066cc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth; /* 点击导航平滑滚动 */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+            font-size: 20px; /* 字体整体调大 */
+            line-height: 1.8;
+            padding: 0 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 布局容器 */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 0;
+        }
+
+        /* 头部介绍 */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            margin: 0 auto 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+        }
+
+        /* 导航栏 */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #e5e5ea;
+            color: var(--accent-color);
+        }
+
+        /* 卡片通用样式 */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            color: var(--text-main);
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        /* 作品集网格 */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .work-item {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #eaeaea;
+            transition: all 0.3s ease;
+        }
+
+        .work-item:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0,102,204,0.1);
+        }
+
+        .work-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .work-item p {
+            font-size: 1rem;
+            margin-bottom: 0;
+        }
+
+        /* 联系方式列表 */
+        .联系人列表 {
+            列表样式: 无;
+        }
+
+        .联系人列表 li {
+            margin-bottom: 15px;
+            字体大小: 1.1rem;
+        }
+
+        .联系人列表 a {
+            颜色var(--accent-color)
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            过渡: 底部边框 0.3秒 缓入缓出;
+        }
+
+        .联系人列表 a:悬停 {
+            border-bottom: 1px solid var(--accent-color);
+        }
+
+        /* 动画效果 */
+        @keyframes fadeIn {
+            起始状态
+{
+不透明度
+： 
+0
+； 
+变换
+： 
+纵向平移
+(
+20
+像素
+)
+； 
+}  
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 600px) {
+            body { font-size: 18px; padding: 0 15px; }
+            .容器{ 内边距: 40px 0; }
+            h1 { font-size: 2rem; }
+              
+            .卡片 { 内边距25px}
+            .作品网格{ 网格列: 1fr; } /* 手机端作品变单列 */
+            nav { gap: 15px; flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<主体>
+
+    <div class="container">
+        
+        <头部>
+            <开始标签>div class="头像"><结束标签>👨‍💻 
+            <h1>你好，我是 [祁连纸鱼]</h1>
+            <p class="subtitle">前端爱好者 / 终身学习者</p>
+        </头部>
+
+
+<导航>
+            <a href="#about">关于我</a>
+            <a href="#portfolio">我的作品</a>
+            <a href="#contact">联系方式</a>
+        </导航>
+
+
+        <section id="about" class="card">
+            <h2>关于我</h2>
+            <p>这是一条测试信息</p>
+            <p>我坚信“先完成，再完美”。目前正在学习如何从零搭建属于自己的数字花园，如果你也有兴趣，欢迎一起交流！</p>
+        </section>
+
+        
+        <section id="portfolio" class="card">
+            <h2>我的作品</h2>
+            <div class="portfolio-grid">
+                <div class="work-item">
+                    <h3>🚀 第一个静态网站</h3>
+                    <p>使用 AI 辅助生成的单文件网页，成功部署在 Cloudflare Pages 上。</p>
+                </div>
+                <div class="work-item">
+                    <h3>✍️ 写作博客</h3>
+                    <p>基于 Markdown 记录日常学习笔记，包含 50+ 篇技术折腾心得。</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact" class="card">
+            <h2>联系方式</h2>
+            <ul class="contact-list">
+                <li>📧 邮箱：<a href="mailto:your-email@example.com">your-email@example.com</a></li>
+                <li>🐙 GitHub：<a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></li>
+                <li>💬 微信：your-wechat-id</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
